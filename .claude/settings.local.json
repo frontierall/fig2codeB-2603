@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp:*)",
+      "Read(//mnt/c/Users/daniel_wj/AppData/**)",
+      "Read(//mnt/c/Users/daniel_wj/**)",
+      "Bash(cmd.exe /c \"claude mcp list\")",
+      "Bash(cmd.exe /c \"where claude\")",
+      "Bash(echo \"exit: $?\")",
+      "Bash(powershell.exe -Command \"Get-Command claude -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem -Path ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local'' -Recurse -Filter ''claude.exe'' -ErrorAction SilentlyContinue | Select-Object FullName\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\Claude_pzs8sxrjxfjjc\\\\LocalCache\\\\Roaming\\\\Claude\\\\claude-code\\\\2.1.87\\\\claude.exe'' mcp add MCPMagic node ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Roaming\\\\MCP Magic\\\\mcp-server.cjs''\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\Claude_pzs8sxrjxfjjc\\\\LocalCache\\\\Roaming\\\\Claude\\\\claude-code\\\\2.1.87\\\\claude.exe'' mcp list\")",
+      "Bash(powershell.exe -Command \"Test-Path ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Roaming\\\\MCP Magic\\\\mcp-server.cjs''\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Roaming\\\\MCP Magic\\\\'' -ErrorAction SilentlyContinue\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Roaming\\\\'' | Where-Object { $_.Name -like ''*MCP*'' -or $_.Name -like ''*Magic*'' }\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Roaming\\\\'' -ErrorAction SilentlyContinue | Select-Object Name\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem -Path ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\'' -ErrorAction SilentlyContinue | Where-Object { $_.Name -like ''*MCP*'' -or $_.Name -like ''*Magic*'' } | Select-Object FullName\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem -Path ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\MCPmagic.MCPMagic_9dwyjbxz2q7bm\\\\'' -Recurse -Filter ''mcp-server.cjs'' -ErrorAction SilentlyContinue | Select-Object FullName\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\Claude_pzs8sxrjxfjjc\\\\LocalCache\\\\Roaming\\\\Claude\\\\claude-code\\\\2.1.87\\\\claude.exe'' mcp remove MCPMagic\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\Claude_pzs8sxrjxfjjc\\\\LocalCache\\\\Roaming\\\\Claude\\\\claude-code\\\\2.1.87\\\\claude.exe'' mcp add MCPMagic node ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\MCPmagic.MCPMagic_9dwyjbxz2q7bm\\\\LocalCache\\\\Roaming\\\\MCP Magic\\\\mcp-server.cjs''\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\Claude_pzs8sxrjxfjjc\\\\LocalCache\\\\Roaming\\\\Claude\\\\claude-code\\\\2.1.87\\\\claude.exe'' mcp add TalkToFigma bunx cursor-talk-to-figma-mcp@latest\")",
+      "Bash(powershell.exe -Command \"Get-Command bun -ErrorAction SilentlyContinue | Select-Object Source; & bun --version\")",
+      "Bash(powershell.exe -Command \"irm bun.sh/install.ps1 | iex\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Users\\\\daniel_wj\\\\.bun\\\\bin\\\\bun.exe'' --version\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\Claude_pzs8sxrjxfjjc\\\\LocalCache\\\\Roaming\\\\Claude\\\\claude-code\\\\2.1.87\\\\claude.exe'' mcp remove TalkToFigma\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Users\\\\daniel_wj\\\\AppData\\\\Local\\\\Packages\\\\Claude_pzs8sxrjxfjjc\\\\LocalCache\\\\Roaming\\\\Claude\\\\claude-code\\\\2.1.87\\\\claude.exe'' mcp add TalkToFigma ''C:\\\\Users\\\\daniel_wj\\\\.bun\\\\bin\\\\bunx.exe'' cursor-talk-to-figma-mcp@latest\")",
+      "mcp__MCPMagic__connection_diagnostics",
+      "mcp__MCPMagic__get_document_info",
+      "mcp__MCPMagic__join_channel",
+      "mcp__MCPMagic__get_node_info",
+      "mcp__MCPMagic__scan_text_nodes",
+      "mcp__MCPMagic__get_styles",
+      "mcp__MCPMagic__scan_nodes_by_types",
+      "mcp__MCPMagic__get_nodes_info",
+      "Bash(mkdir -p \"C:\\\\Users\\\\daniel_wj\\\\OneDrive\\\\Documents\\\\fig2codeB\\\\.claude\")",
+      "Bash(\"C:\\\\Users\\\\daniel_wj\\\\OneDrive\\\\Documents\\\\fig2codeB\\\\.claude\\\\launch.json\")",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
